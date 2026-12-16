@@ -1,0 +1,8 @@
+/documentation/
+/Cinema_Seat_Reservation_System_Presentation.pptx
+/manual_test_findings.txt
+/NOTES.txt
+/run-output.log
+/target/
+*.log
+/Release 1.0.zip
